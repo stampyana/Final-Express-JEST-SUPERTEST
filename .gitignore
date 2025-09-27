@@ -11,3 +11,7 @@ VersionControl1/dist/
 
 # Jupyter
 .ipynb_checkpoints/
+
+node_modules
+dist
+.quasar
